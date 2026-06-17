@@ -1,0 +1,20 @@
+/* Custom Global Style Modifications */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #030303;
+}
+
+/* Premium Apple-Style Soft Shadow Glow Layer */
+.premium-glow {
+    box-shadow: 0 0 60px -15px rgba(0, 255, 163, 0.12);
+}
+
+/* Minimalist Dark Mode Structured Outline Borders */
+.premium-border {
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Smooth Input Focus Highlights */
+textarea:focus, select:focus {
+    box-shadow: 0 0 20px -5px rgba(16, 185, 129, 0.2);
+}
